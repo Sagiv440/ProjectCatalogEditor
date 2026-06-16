@@ -1,0 +1,811 @@
+[
+  {
+    "highlight": true,
+    "category": "Game Development",
+    "id": "fish-season",
+    "name": "Fish Season",
+    "description": "A mobile game for those who love fishing and blowing up boats while riding the bus. Sail the seas, find your fortune, and oh, don’t forget the fish! 🎣🛥️",
+    "tags": [
+      {
+        "name": "C#",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Unity",
+        "color": "green-text-gradient"
+      },
+      {
+        "name": "Blender 3D",
+        "color": "pink-text-gradient"
+      },
+      {
+        "name": "Photoshop",
+        "color": "yellow-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/fish_Season.png",
+    "details": {
+      "body": "<h3 class=\"font-bold text-2xl\">Description</h3>\n<p>\nFish Season is a hyper-casual game where you control a small fishing boat and sail across the pond collecting fish. \nAs time passes, more boats appear&mdash;competing to grab the fish first and sometimes even trying to sink your boat.\n<br><br>\nMeanwhile, the waters grow increasingly treacherous. \nStay sharp, move fast, and fight to become the champion of this year's <strong>FISH SEASON</strong>!\n</p>\n<p><br></p>\n<h3 class=\"font-bold text-2xl\">Prologue</h3>\n<p>Fish Season I is the first project that my team of three and I carried from initial concept, through prototyping and full production, all the way to publishing on Steam. It marks not only my first completed commercial release, but also the first project where I led a team from start to finish.\nAlthough the game was ultimately a commercial failure, the experience and skills gained along the way proved invaluable and continue to shape my future projects.\n</p>\n<p><br></p>\n<h3 class=\"font-bold text-2xl\">One Scene Game</h3>\n<p>The project was built entirely within a single Unity scene. This allowed for a smoother transition from the menu to gameplay, creating a more natural flow throughout the game. However, it also introduced several challenges.\n </p>\n<p>First, the scene needed to be reset dynamically during gameplay. This meant that every system had to be connected to a custom reset mechanism capable of restoring the game state without reloading the scene.\n </p>\n<p>Secondly, because the entire game exists within a single scene, all systems are always active. This requires each system to constantly be aware of the game’s current state in order to avoid conflicts with other systems.\n</p>\n<p><img src=\"https://img.itch.zone/aW1nLzI2NTA3MTE4LnBuZw==/original/YLw7%2Ba.png\"><br></p>\n<p><br></p>\n<h3 class=\"font-bold text-2xl\">Modular Assets</h3>\n<p>All the assets in the game like the dock are a small collection of assets that are used to make all the props and models in it.\n<span></span><span></span>\n</p>\n<p><strong><br></strong></p><p><strong>Dock Assets:\n<img style=\"cursor: pointer; max-width: 100%; height: auto !important; vertical-align: middle;\" src=\"https://img.itch.zone/aW1nLzI2NTA3NTYzLnBuZw==/original/m2J2CS.png\"></strong>\n</p>\n<p><strong><br></strong></p><p><strong>Main Dock:&nbsp;</strong><span></span><img style=\"cursor: pointer; max-width: 100%; height: auto !important; vertical-align: middle; color: inherit; font-family: inherit; font-size: inherit;\" src=\"https://img.itch.zone/aW1nLzI2NTA3NTU0LnBuZw==/original/gilR%2Bm.png\">\n</p>\n<p><strong><br></strong></p>\n<h3 class=\"font-bold text-2xl\">Shaders and Effects</h3>\n<p>Many of the visual effects in the game are rendered using simple shaders and particle systems.\n</p>\n<p><img style=\"cursor: pointer; max-width: 100%; height: auto !important; vertical-align: middle;\" src=\"https://img.itch.zone/aW1nLzI2NTA3ODMzLmdpZg==/original/kQ%2BM3b.gif\">\n</p>\n<p><br></p>\n<h3 class=\"font-bold text-2xl\">Reset System</h3>\n<p>To synchronize all major systems without resetting the entire scene, a custom reset system was implemented. It consists of two main components:\n </p>\n<p><strong>Interface</strong> – A C# interface that standardizes how components implement their reset behavior.&nbsp;</p>\n<p><img src=\"https://img.itch.zone/aW1nLzI2NTA3MjkwLnBuZw==/original/xtvTRk.png\" style=\"color: inherit; font-family: inherit; font-size: inherit;\"><span></span></p>\n<p><strong><br></strong></p>\n<p><strong>Reset Function</strong> – A central function responsible for invoking the reset logic across all relevant components.</p>\n<p><img src=\"https://img.itch.zone/aW1nLzI2NTA3MzI0LnBuZw==/original/mGn%2Fd0.png\" style=\"color: inherit; font-family: inherit; font-size: inherit;\"><span></span></p>\n<p><br></p>\n<h3 class=\"font-bold text-2xl\">Generic Object Pool System</h3>\n<p>Due to the constant spawning and despawning of items and enemies, a simple and modular system was needed to manage projectiles, loot drops, and enemy entities.\n </p>\n<p>To address this, an object pooling system was implemented. It is a self-contained script that handles the spawning and despawning of objects within the game. The only responsibility of the developer is to disable objects when they are no longer needed, rather than destroying them.\n</p>\n<p><strong>ObjectPool assets:&nbsp;</strong></p>\n<p><strong><br><img src=\"https://img.itch.zone/aW1nLzI2NTA3NDMxLnBuZw==/original/E9yLg0.png\"></strong> <br></p>\n<h3 class=\"font-bold text-2xl\"></h3>\n<h3></h3>\n<p><br></p>\n<h3 class=\"font-bold text-secondary\"><a href=\"https://store.steampowered.com/app/3602600/Fish_Season/\">Link To The Steam Page</a></h3>\n<p><a href=\"https://store.steampowered.com/app/3602600/Fish_Season/\"><br></a><br></p>\n<p><a href=\"https://store.steampowered.com/app/3602600/Fish_Season/\"></a></p>",
+      "videos": [
+        "https://www.youtube.com/watch?v=-1cAULuj4NA"
+      ],
+      "images": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3602600/b73238e5bc311cb6ca5aa065da485c0796eab5f0/ss_b73238e5bc311cb6ca5aa065da485c0796eab5f0.1920x1080.jpg?t=1750506186",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3602600/9e74cf748357ab6ec1fc5cf6cf43f3c893c19121/ss_9e74cf748357ab6ec1fc5cf6cf43f3c893c19121.1920x1080.jpg?t=1750506186"
+      ],
+      "likes": [
+        {
+          "name": "Steam Page",
+          "url": "https://store.steampowered.com/app/3602600/Fish_Season/"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Game Development",
+    "id": "roboshift",
+    "name": "Roboshift",
+    "description": "Co-developed a first-person tower defense game with asymmetric level design. Designed dynamic AI, resource management systems, and fortifications like traps and turrets. Focused on story-driven gameplay and player",
+    "tags": [
+      {
+        "name": "C#",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Unity",
+        "color": "green-text-gradient"
+      },
+      {
+        "name": "Blender 3D",
+        "color": "pink-text-gradient"
+      },
+      {
+        "name": "Photoshop",
+        "color": "yellow-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/roboShift.png",
+    "details": {
+      "body": "<p>\nRoboShift is a first-person base-defense brawler where the player must defeat the level’s boss while also protecting their base from waves of enemies.\nAfter waking up from a coma, you find yourself abandoned on a remote planet. Due to complications with the AI responsible for the terraforming effort, the colony was abruptly evacuated. \nNow stranded and equipped with a bionic arm capable of crafting advanced contraptions, you must uncover what happened and find a way back to civilization.\n<br/><br/>\n\nThis project is a joint effort between me and a guy named More.<br/>\nWe spent the last two years building the world, refining the mechanics, and getting the project off the ground.<br/>\nUnfortunately, due to external factors, we decided to pause development on RoboShift for the time being. No updates or new insights are planned for now.\n<br/><br/>\n\nIf the project ultimately goes nowhere, it will be released publicly — and you are welcome to use it however you wish.\nThe link to the repository will be published here.\n</p>\n\n",
+      "videos": [
+        "https://www.youtube.com/watch?v=MKdnPXl3_ng",
+        "https://www.youtube.com/watch?v=lz61cXWy43I",
+        "https://www.youtube.com/watch?v=sg_2uD6ezKI"
+      ],
+      "images": [],
+      "likes": []
+    }
+  },
+  {
+    "category": "Game Development",
+    "id": "rts-game",
+    "name": "RTS Game",
+    "description": "A hobby project used to experiment with multi-layer AI using a Minimax-based decision system and AI-driven unit behavior. On the challenges was to create a general interface so that both AI and Player can control the units.",
+    "tags": [
+      {
+        "name": "C#",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Unity",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/rts_TumeNaile.png?raw=true",
+    "details": {
+      "body": "<p>A Strategy game made using <code>Unity 2018.2.12f1 (64-bit)</code> where the player controls an army of troops and the goal is to destroy the enemy base while defending yours.</p><br/><h3 class='font-bold text-2xl'>Project Ghoul</h3><p>As a way to learn about video game AI, I made an RTS (Real-Time Strategy) game where the player controls a small army with the goal of destroying the enemy's main army building. The core of the game consists of individual units with their own AI, allowing them to make decisions, and a larger army manager that organizes and sorts them as it passes down orders from the player or the AI. The enemy AI uses a simple minimax algorithm that translates the battlefield into a tree of possible choices, each assigned a value. This system gives the AI the flexibility to plan ahead and respond to the player's behavior while remaining performance efficient. To implement many of these systems, I relied on features of .NET and C#, such as events and delegates, to allow units to subscribe and unsubscribe to receive orders from the manager as they are being selected.</p><br/><p><strong>Link to the video demo:</strong> <a href='https://youtu.be/5TpPYrwQT54' target='_blank' rel='noopener noreferrer' class='text-secondary' >here</a></p><br/><h3 class='font-bold text-2xl'>How To Play</h3><ol><li>● 1. Use the <code>right mouse</code> button to select the troop you want to move and the <code>left mouse</code> button to click where you want it to move.</li><li>● 2. Hold <code>left shift</code> while clicking the <code>right mouse</code> button on troops to control multiple troops at the same time.</li><li>● 3. Click on the base to buy more units.</li><li> ● 4.Capture resource points to secure more resources for your army.</li><li>● 5. Move the mouse cursor to the edges of the screen to move the camera.</li></ol>",
+      "videos": [
+        "https://www.youtube.com/watch?v=5TpPYrwQT54"
+      ],
+      "images": [
+        "https://github.com/Sagiv440/Unity_Strategy/raw/main/Screenshot%20from%202024-05-14%2013-18-30.png?raw=true",
+        "https://github.com/Sagiv440/Unity_Strategy/raw/main/SpaceMarines.png?raw=true"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/Unity_Strategy"
+        },
+        {
+          "name": "Download Sample AI VS AI",
+          "url": "https://github.com/Sagiv440/Unity_Strategy/releases/download/Test_build/Strategy.AI.vs.AI.rar"
+        },
+        {
+          "name": "Download Sample Player VS AI",
+          "url": "https://github.com/Sagiv440/Unity_Strategy/releases/download/Test_build/Strategy.Player.vs.AI.rar"
+        }
+      ]
+    }
+  },
+  {
+    "highlight": true,
+    "category": "Electronics",
+    "id": "tetris-esp32",
+    "name": "Tetris_ESP32",
+    "description": "My University Graduation Project: Tetris that runs a python interpretor that run on a an ESP32 micro controller. with a PS2 controller to boot.",
+    "tags": [
+      {
+        "name": "Python",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "ESP-32",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "MicroPython",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "SPI",
+        "color": "blue-text-gradient"
+      }
+    ],
+    "image": "https://raw.githubusercontent.com/Sagiv440/Tetris_ESP32/refs/heads/main/Assets/Tetris-ESP32-Logo.png",
+    "details": {
+      "body": "<p class='font-bold text-2xl'>Description</p><p>Tetris ESP32 is my university final project. It’s a custom-built Tetris machine powered by an ESP-32 microcontroller and controlled using a PS2 game controller. Under the hood, the controller runs a MicroPython interpreter that reads, decodes, and executes Python scripts in real time, allowing us to modify, add, or remove code as needed.</p><br/><p class='font-bold text-2xl'>PS2 Controller</p><p>The PlayStation 2 controller uses the SPI protocol for communication, which the ESP32 supports. This allows us to read — and occasionally write — data to the controller.</p><br/><p class='font-bold text-2xl'>Wi-Fi</p><p>For an extra challenge, I decided that in order to view high scores from all players, the ESP32 should connect to Wi-Fi and display them through a browser interface. In the game's options menu, there is a “Network” option that lets the ESP32 connect to any nearby Wi-Fi network.</p><br/><p class='font-bold text-2xl'>Tetris</p><p>There isn’t much to say — it’s Tetris, or at least a close version of it. The game itself was originally an older project of mine written in C++. Feeling confident that I could adapt it, and knowing that squares are the easiest thing to draw on the screen, it was the perfect fit for our project.</p>\n\n",
+      "videos": [
+        "https://www.youtube.com/watch?v=B0UTAnWJAis"
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/Sagiv440/Tetris_ESP32/refs/heads/main/Assets/Photos/Game1.jpg?raw=true",
+        "https://raw.githubusercontent.com/Sagiv440/Tetris_ESP32/refs/heads/main/Assets/Screenshots/Screenshot%20from%202025-11-29%2010-06-58.png?raw=true",
+        "https://raw.githubusercontent.com/Sagiv440/Tetris_ESP32/refs/heads/main/Assets/Photos/Home_screen_DSC0371.jpg?raw=true",
+        "https://raw.githubusercontent.com/Sagiv440/Tetris_ESP32/refs/heads/main/Assets/Screenshots/Screenshot%20from%202025-11-29%2010-02-12.png?raw=true",
+        "https://raw.githubusercontent.com/Sagiv440/Tetris_ESP32/refs/heads/main/Assets/Screenshots/Screenshot%20from%202025-11-29%2010-01-14.png?raw=true",
+        "https://raw.githubusercontent.com/Sagiv440/Tetris_ESP32/refs/heads/main/Assets/Screenshots/Screenshot%20from%202025-11-29%2010-03-31.png?raw=true"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/Tetris_ESP32/tree/main"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Electronics",
+    "id": "minecract",
+    "name": "Minecraft World Generator",
+    "description": "A prototype built to explore 3D engines and rendering pipelines. build a custom C++ game engine with OpenGL for terrain generation and rendering. Implements Perlin noise for procedural terrain creation.",
+    "tags": [
+      {
+        "name": "C++",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "OpenGL",
+        "color": "green-text-gradient"
+      },
+      {
+        "name": "Custom Engine",
+        "color": "pink-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/mincraft.png?raw=true",
+    "details": {
+      "body": "<p>This is a prototype I made to learn about 3D engines and the rendering pipeline. It is a small application that procedurally generates terrain similar to the terrain in the game Minecraft.</p><br/><h3 class='font-bold text-2xl'>Built Points</h3><ul><li>● Terrain is divided into small chunks of 100x100x256 blocks that are stored in memory using a key-value pair (key: chunk position, value: memory address).</li><li>● World rendering is done using the OpenGL rendering API and shader scripts that dictate the flow of data to and from the GPU.</li><li>● Custom game engine handles data sorting and provides simple first-person controls to explore the generated terrain.</li><li>● The application uses a Perlin noise algorithm to generate the continuous terrain.</li></ul><br/><h3 class='font-bold text-2xl'>Dependencies</h3><p>To compile the project, you will need to link the following libraries:</p><ul>●GLFW, GLEW for OpenGL</li><li>● libnoise for the Randomizer</li><li> ● SOIL2 for handling images</li></ul>",
+      "videos": [],
+      "images": [
+        "https://github.com/Sagiv440/Minecraft-World-Generator/raw/main/screenshot/Screenshot%20from%202024-04-11%2013-06-53.png?raw=true",
+        "https://github.com/Sagiv440/Minecraft-World-Generator/raw/main/screenshot/Screenshot%20from%202024-04-11%2013-04-45.png?raw=true"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/Minecraft-World-Generator"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Electronics",
+    "id": "carnelianai",
+    "name": "Carnelian AI",
+    "description": "A cross-platform AI harness allowing AI to work directly within the confines of your projects.",
+    "tags": [
+      {
+        "name": "Claude code",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "MCP",
+        "color": "green-text-gradient"
+      },
+      {
+        "name": "LLM",
+        "color": "pink-text-gradient"
+      }
+    ],
+    "image": "https://github.com/Sagiv440/Carnelian_AI/blob/main/src/AI_Interface/Assets/Screenshot%202026-06-13%20225409.png?raw=true",
+    "details": {
+      "body": "\n    <p>A cross-platform AI harness with local and cloud providers, allowing AI to work directly within the confines of your projects — editing files, configuring projects, and setting up environments for your development and planning.</p>\n    <br />\n    <br />\n    <p>This app started as a <a href=\"https://claude.ai/\">Claude Code</a> project for learning AI, but I find myself using it in my day-to-day life.</p>\n    <h2 class='font-bold text-4xl'>About</h2>\n    <p>Carnelian is a privacy-first AI workspace. Point it at a local Ollama server and chat totally offline, or add a cloud API key to mix in hosted models. It runs four modes from one window — direct chat, web-augmented answers, deep research, and a tool-using agent scoped to a project directory.</p>\n<br />\n<br />\n    <h2 class='font-bold text-4xl'>Features</h2>\n    <ul>\n        <li><strong>Four modes</strong> — <strong>Chat</strong>, <strong>Web Search</strong> (one search injected as context), <strong>Deep Research</strong> (plan → read → cited report), and <strong>Project</strong> (a sandboxed, tool-using agent that reads/writes files, runs commands, and edits docs).</li>\n        <li><strong>Local or cloud</strong> — Ollama out of the box; OpenAI, Gemini, Claude, DeepSeek, Nvidia and Mistral via API key, with per-provider budget tracking.</li>\n        <li><strong>Project agents & a Lead orchestrator</strong> — selectable personas that can delegate subtasks to specialist agents, ask clarifying questions, and plan work in phases.</li>\n        <li><strong>MCP support</strong> — connect external Model Context Protocol servers (stdio or HTTP) for extra tools, resources, and prompts.</li>\n        <li><strong>Persistent memory</strong> — global + per-project facts injected into every mode.</li>\n        <li><strong>Voice</strong> — read replies aloud with a one-click local Piper TTS engine.</li>\n        <li><strong>Extras</strong> — per-prompt Thinking toggle, hardware-aware model recommender, full Markdown rendering, image/document attachments, and Office-doc generation.</li>\n    </ul>\n<br />\n<br />\n    <h2 class='font-bold text-4xl'>Quick Start</h2>\n    <h3 class='font-bold text-2xl'>Setup</h3>\n    <ol>\n        <li>Download the latest build <a href=\"https://github.com/Sagiv440/Carnelian_AI/releases\">here</a></li>\n        <li>Install <a href=\"https://ollama.com\">Ollama</a> and start it: <code>ollama serve</code></li>\n        <li>Pull a model: <code>ollama pull llama3</code> (the Project agent needs a tool-calling model, e.g. <code>ollama pull llama3.1</code>).</li>\n        <li>Run the app (see below). Cloud providers are optional — add keys in <strong>Settings → AI Model → Web Models</strong>.</li>\n    </ol>\n<br />\n<br />\n    <h3 class='font-bold text-2xl'>Start Using</h3>\n    <ul>\n        <li><strong>Pick a model</strong> from the dropdown at the top-right; the dot beside it shows connection status. <strong>Pick an agent</strong> from the picker next to it — agent and model are independent.</li>\n        <li><strong>New Chat / Project</strong> buttons are in the sidebar. Creating or opening a project enters Project mode; its chats are saved under <code>&lt;project&gt;/.AI/chats</code>, and any skill files in the project are loaded into the agent's system prompt. While a project is active the sidebar gains a <strong>Files</strong> tab (a live tree of the project directory).</li>\n    </ul>\n\n",
+      "<": "",
+      "videos": [],
+      "images": [
+        "https://github.com/Sagiv440/Carnelian_AI/blob/main/src/AI_Interface/Assets/Screenshot%202026-06-13%20225540.png?raw=true",
+        "https://github.com/Sagiv440/Carnelian_AI/blob/main/src/AI_Interface/Assets/Screenshot%202026-06-13%20225409.png?raw=true"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://sagiv440.github.io/Carnelian_AI/"
+        }
+      ]
+    }
+  },
+  {
+    "highlight": true,
+    "category": "Fullstack",
+    "id": "sowrd-of-desteny",
+    "name": "Sowrds Of Desteny",
+    "description": "An online fighting game experience where players can test their skills against the toughest opponents. Improve your strength and refine your abilities as you progress, earn rewards, and rise through the ranks to become a champion.",
+    "tags": [
+      {
+        "name": "php",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "JavaScript",
+        "color": "green-text-gradient"
+      },
+      {
+        "name": "css",
+        "color": "green-text-gradient"
+      },
+      {
+        "name": "Blender",
+        "color": "pink-text-gradient"
+      },
+      {
+        "name": "Unity",
+        "color": "pink-text-gradient"
+      }
+    ],
+    "image": "https://isgame.tempurl.co.il/assets/images/logo.png",
+    "details": {
+      "body": "<h3 class=\"font-bold text-2xl\">Description</h3>\n<p>In partnership with another developer, this game was created out of passion to recreate the experience of classic free web-based games from the 1990s, while incorporating modern elements to appeal to contemporary audiences.</p><p><img src=\"https://img.itch.zone/aW1nLzI2NTUxNjI1LnBuZw==/original/B2yoQ%2B.png\"><br></p><p><br></p>\n<h3 class=\"font-bold text-2xl\">My Rolls And Resposeblityes</h3>\n<p>As this project was built in PHP&mdash;a language I am not very familiar with&mdash;my role focused on designing and implementing the UI/UX, as well as creating the game’s visual assets.</p>\n<p></p>\n<p><br></p>\n<h3 class=\"font-bold text-2xl\">Assets Props.</h3>\n<p>Many of the major assets in the game, such as the castle, buildings, and rooms, were created using Blender. To accelerate the development process, many props were designed as asset packs, allowing for quick and efficient building, modification, and reuse of models within scenes.</p>\n<p><img src=\"https://img.itch.zone/aW1nLzI2NTUxMzIzLnBuZw==/original/apHwGs.png\"><br></p>\n<p><strong>Castle:</strong><br></p>\n<p><img src=\"https://img.itch.zone/aW1nLzI2NTUxMzUwLnBuZw==/original/naDXkx.png\"><br></p>\n<p><br></p>\n<h3 class=\"font-bold text-2xl\">Scene Building in Unity</h3>\n<p>Although many of the rooms in the game were created in Blender, the outdoor environments were built using Unity HDRP. With access to high-quality assets from the Unity Asset Store, creating natural environments became a smooth and efficient process.</p>\n<p><img src=\"https://img.itch.zone/aW1nLzI2NTUxNTE0LnBuZw==/original/KepyKI.png\"><br></p>\n<p><br></p>\n<h3 class=\"font-bold text-2xl\">Scene Building in Blender</h3>\n<p>Almost all rooms in the game were rendered as individual scenes in Blender. By leveraging the Cycles rendering engine, high-quality visuals with clean and consistent lighting were achieved.</p>\n<p><img src=\"https://img.itch.zone/aW1nLzI2NTUxMDYxLnBuZw==/original/cpZKBS.png\"><br></p>\n<p><strong>Editor:</strong><br><img src=\"https://img.itch.zone/aW1nLzI2NTUxMTUwLnBuZw==/original/HzoRB7.png\"><br></p>\n<p><br></p>\n<p><br></p>",
+      "videos": [],
+      "images": [
+        "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/sowrdOfDesteny/Screenshot%20from%202026-04-06%2023-54-18.png",
+        "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/sowrdOfDesteny/Screenshot%20from%202026-04-06%2023-55-13.png",
+        "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/sowrdOfDesteny/Screenshot%20from%202026-04-06%2023-54-43.png",
+        "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/sowrdOfDesteny/Screenshot%20from%202026-04-06%2023-55-23.png"
+      ],
+      "likes": [
+        {
+          "name": "Link To The Game",
+          "url": "https://isgame.tempurl.co.il/"
+        }
+      ]
+    }
+  },
+  {
+    "highlight": true,
+    "category": "Electronics",
+    "id": "nes-emulator",
+    "name": "NES_emulator",
+    "description": "This Emulator is build using only standrd library. Sow you can use what ever graphics and input library you want",
+    "tags": [
+      {
+        "name": "C++",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "6502_Assembly",
+        "color": "green-text-gradient"
+      },
+      {
+        "name": "SFML",
+        "color": "pink-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/nes_emulator.png?raw=true",
+    "details": {
+      "body": "<p><strong>NES Emulator Project</strong></p><p>This project is a full software recreation of the Nintendo Entertainment System, built to understand how classic hardware works from the ground up. It replicates the internal behavior of the console through cycle-accurate emulation, allowing NES games to run as they would on the original system.<br/><br/>The emulator simulates key components of the NES:</p><p><strong>CPU Emulation:</strong><br/>Implements the 6502 processor, handling opcodes, addressing modes, registers, stack operations, interrupts, and clock timing. The CPU executes instructions cycle by cycle, ensuring accurate synchronization with the rest of the system.<br/><br/><strong>PPU (Picture Processing Unit):</strong><br/>Replicates the NES graphics hardware, including background rendering, sprite evaluation, palette handling, scroll registers, and the full 262-scanline pipeline. This enables correct drawing of tiles, sprites, and frame updates.<br/><br/><strong>APU (Audio Processing Unit):</strong><br/>Simulates the system’s audio channels—pulse, triangle, noise, and DMC. Although simplified, it mimics the logic that generates NES-style sound output.<br/><br/><strong>Cartridge & Mapper System:</strong><br/>Supports loading NES ROMs and interpreting their metadata. Implements mapper logic to handle bank switching, memory mirroring, and game-specific hardware behavior.<br/><br/><strong>Memory Bus & Timing:</strong><br/>Coordinates communication between CPU, PPU, cartridge, and RAM. Ensures accurate cycle-level timing so instructions and rendering stay synchronized.<br/><br/><strong>Debugging & Display Tools:</strong><br/>Includes optional visualization components such as CPU state monitoring, tile viewer prototypes, and test ROM compatibility for diagnosing accuracy.<br/><br/></p><p>This emulator was created as a hands-on learning experience—an exploration into how low-level hardware, assembly execution, and real-time rendering work together in a classic game console.</p>",
+      "videos": [],
+      "images": [
+        "https://github.com/Sagiv440/NES_emulator/raw/master/ScreenShots/Screenshot%20from%202023-01-29%2021-32-13.png?raw=true",
+        "https://github.com/Sagiv440/NES_emulator/raw/master/ScreenShots/Screenshot%20from%202023-01-29%2021-32-21.png?raw=true"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/NES_emulator"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Game Development",
+    "id": "tetris",
+    "name": "Tetris",
+    "description": "This project is was made to as a way to learn the basics of making games And the princibls of games developments and framework. This project use the OLC Pixel Game Engine to render the game on to the screen.",
+    "tags": [
+      {
+        "name": "C++",
+        "color": "blue-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/tetris.png?raw=true",
+    "details": {
+      "body": "This project was my first attempt at creating a complete, fully functional application from scratch.<br/>It brought together skills from multiple disciplines, including core game-development principles and object-oriented programming.<br/><br/>The project was built using C++ on a Windows machine. As a low-level language with direct access to memory, C++ provides high performance and precise control over how data is managed—at the cost of increased complexity, which in this case was a welcome challenge.<br/><br/>Throughout development, I learned how to structure real-time systems, manage game loops, handle input efficiently, and design reusable classes for gameplay logic. Implementing Tetris mechanics helped deepen my understanding of collision handling, grid management, timing control, and rendering optimizations.<br/><br/>Overall, this project served as a foundational learning experience that strengthened my confidence in building more advanced systems and understanding how games work internally.  <br/><br/><br/>PS: I know about the 'Tatrice' on top of the image. I was yong back then :)",
+      "videos": [],
+      "images": [
+        "https://github.com/Sagiv440/Tetris/raw/master/screenshots/Screenshot%20from%202024-05-16%2016-36-05.png?raw=true"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/Tetris"
+        }
+      ]
+    }
+  },
+  {
+    "highlight": true,
+    "category": "Game Development",
+    "id": "the-assaulters",
+    "name": "The Assaulters",
+    "description": "A simple tower defence game inspired by the world war 2 media. made from scratch using Blender 2.49",
+    "tags": [
+      {
+        "name": "Blender 3D",
+        "color": "blue-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/The%20Assaulters/MainMeun.png",
+    "details": {
+      "body": "<h3 class='font-bold text-2xl'>Description</h3>\n<p>\nThis is the first game I ever created — a small tower-defense experience inspired by the opening scene of the movie <em>Saving Private Ryan</em>.\nYou play as the defenders holding the beach against incoming waves of enemies.\nThe longer you survive, the tougher and more varied the enemy forces become.\n</p>\n\n<br/><br/>\n\n<h3 class='font-bold text-2xl'>All in One</h3>\n<p>\nAll models, rigs, scripting, and animations were made in Blender. As a kid, this was incredibly handy — everything existed in one place, making the workflow very easy. I could create models in one scene and immediately use them in the game in another.\nThis is also where I first learned about key concepts like frame-time optimization and basic event systems.\n</p>\n\n<br/><br/>\n\n<h3 class='font-bold text-2xl'>Programming</h3>\n<p>\nOnce all the assets were created, I needed a way to control their logic. Fortunately, Blender had the solution built in. Back then, Blender included a node-based logic editor. It was rough, mostly good for simple logic, while the finer adjustments were handled through Python scripts.\nFor me, it was perfect — all game events and inputs were managed through this system, from menu logic to the level manager to the player controller.\n</p>\n\n<br/><br/>\n\n<h3 class='font-bold text-2xl'>How to Play</h3>\n<ol>\n<li>● Use the mouse to aim the machine gun.</li>\n<li>● Right-click to fire the machine gun.</li>\n<li>● Left-click to call in artillery support (has a cooldown, so use it wisely).</li>\n<li>● Press <strong>TAB</strong> to pause the game.</li>\n</ol>\n<br/><br/>\n<iframe frameborder=\"0\" src=\"https://itch.io/embed/4267710?dark=true\" width=\"552\" height=\"167\"><a href=\"https://sagiv440.itch.io/the-assulters\">The Assaulters by Sagiv440</a></iframe>\n\n",
+      "": "",
+      "videos": [
+        "https://www.youtube.com/watch?v=_iqxz8Oibu8"
+      ],
+      "images": [
+        "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/The%20Assaulters/Gameplay-04.png",
+        "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/The%20Assaulters/InfoScreen.png",
+        "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/The%20Assaulters/Gameplay-02.png",
+        "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/The%20Assaulters/Gameplay-06.png"
+      ],
+      "likes": [
+        {
+          "name": "Download The Game",
+          "url": "https://sagiv440.itch.io/the-assulters"
+        }
+      ]
+    }
+  },
+  {
+    "highlight": true,
+    "category": "Game Development",
+    "id": "rough-shinobi",
+    "name": "Rough Shinobi (GlobalGameJam2026)",
+    "description": "Imagine a world where every person is a ninja, bound to the power of a mask. You stand alone, driven by hatred. Explore the world, fight rival ninjas, claim their masks, and master their abilities to win it all.",
+    "tags": [
+      {
+        "name": "C#",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Unity",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://img.itch.zone/aW1nLzI1MzUzNjY2LnBuZw==/315x250%23c/6LOx%2Bn.png",
+    "details": {
+      "body": "<p><br>As part of the Global Game Jam 2026 competition, me and a couple of friends from the industry came together to make this game.<br/>\n\nThis year the theme for the competition was \"Masks\". <br/>\n<br/>\nRough Shinobi is a 2D platformer centered around a ninja that fights other ninjas. The main goal of the game is to reach the end of the level. This is accomplished by using power masks. Each enemy carries a mask that gives them power; by killing them, you can pick up the mask and wear it, gaining its power. <br/>\n\nWith a full set of 2D controls, a simple system, and an extra slot for holding an additional mask, it offers a full and challenging experience.<br/>\n<br/>\nIn this project I took the role of general programmer and game developer, handling all the technical tasks: code structure, implementing core game mechanics, and bug fixes. <br/>\n\nMy team’s responsibility was mainly creating art, VFX, and animation, with AI supplementing the rest, such as placeholders and audio.<br/>\n<br/></p>\n\n<p classname='font-bold' >Special thanks to:&nbsp;<br/><a class='text-secondary' lang='' title='View user profile.' href='https://globalgamejam.org/users/danshomrony'>Dan Shomrony</a>: Artist, Game Designer</p>\n\n<p><a class='text-secondary' lang='' title='View user profile.' href='https://globalgamejam.org/users/dekel-carolla'>Dekel Carolla</a>: VFX Art, Animations</p>\n\n<p><a class='text-secondary' lang='' title='View user profile.' href='https://globalgamejam.org/users/sagiv440'>Sagiv Reuben</a>: Programmer, Game Developer</p>\n<br/><br/>\n<iframe frameborder=\"0\" src=\"https://itch.io/embed/4255754?dark=true\" width=\"552\" height=\"167\"><a href=\"https://sagiv440.itch.io/rough-shinobi\">Rouge Shinobi by Sagiv440</a></iframe>\n",
+      "videos": [
+        "https://www.youtube.com/watch?v=wpGdCdVK-pc"
+      ],
+      "images": [
+        "https://img.itch.zone/aW1hZ2UvNDI1NTc1NC8yNTM1MzkyNS5wbmc=/original/enu%2Bb9.png",
+        "https://img.itch.zone/aW1hZ2UvNDI1NTc1NC8yNTM1MzkyNy5wbmc=/original/92K0jR.png",
+        "https://img.itch.zone/aW1hZ2UvNDI1NTc1NC8yNTM1MzkyNi5wbmc=/original/zgcgp1.png",
+        "https://img.itch.zone/aW1hZ2UvNDI1NTc1NC8yNTM1MzkyNC5wbmc=/original/ILqVPb.png"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/DYC20/GGJ26"
+        },
+        {
+          "name": "Global Game Jam",
+          "url": "https://globalgamejam.org/games/2026/rouge-shinobi-3"
+        },
+        {
+          "name": "Itch.io",
+          "url": "https://sagiv440.itch.io/rough-shinobi"
+        }
+      ]
+    }
+  },
+  {
+    "highlight": true,
+    "category": "Game Development",
+    "id": "bubble-bi-babble-boo",
+    "name": "Bubble Bi & Bubble Boo (GlobalGameJam2025)",
+    "description": "The ultimate underwater bubble adventure! Bubble Bi & Bubble Boo is a two-player cooperative game that dives deep into teamwork and strategy. In this unique underwater challenge, players control two air bubbles striving to reach the water’s surface. But it’s not as simple as it sounds!",
+    "tags": [
+      {
+        "name": "C#",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Unity",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/bubbleTitle.png?raw=true",
+    "details": {
+      "body": "<h3 class=\"font-bold text-2xl\">Description</h3>\n<p>The ultimate underwater bubble adventure!\n<br>\n<br>Bubble Bi & Bubble Boo is a two-player cooperative game that dives deep into teamwork and strategy. In this unique underwater challenge, players control two air bubbles striving to reach the water’s surface. But it’s not as simple as it sounds!\n</p>\n<br><br>\n<h3 class=\"font-bold text-2xl\">Game Play</h3>\n<p>This game is a two player Co-Op game were itch both player relay on one anther to get to the top and finish the level. passing air between one anther to in-hail or ex-hail itch other to avoid avoid&nbsp;and to pass through narro spaces.</p>\n<br><br>\n<h3 class=\"font-bold text-2xl\">Manage The Team</h3>\n<p>One of the manger part of building a project is the proper management of the team and the recognition of your team skills and strengths.&nbsp;\n<img src=\"https://img.itch.zone/aW1hZ2UvMzI3MjcwOC8xOTUzMjQ4OS5wbmc=/original/oDZwDS.png\"></p>\n<br/>\n<h3 class=\"font-bold text-2xl\"><br>General Controls\n</h3>\n<p>Both players share the same player controller script. this allow modular design and faster development. witch are crustal for the crunch time of a Game Jam.\n</p>\n<img src=\"https://img.itch.zone/aW1nLzI2NzU0NDE2LnBuZw==/original/EzcSHM.png\">\n<br><br>\n<h3 class=\"font-bold text-2xl\">Art and Designe</h3>\n<p>Working with professional&nbsp; game artists and working with limited time of the Jam. putting. the artist took the responsibilities over all art designs art style of the game.<br>with me giving my honest opinion in order for all members to be syncronize</p>\n<p>\n<img src=\"https://raw.githubusercontent.com/Sagiv440/GlobalGameJam2025/master/Screenshots/GameScreenShot1.PNG\"><br></p>\n<br><br>\n<p classname=\"font-bold\">Special thanks to:&nbsp;<br><a class=\"text-secondary\" lang=\"\" title=\"View user profile.\" href=\"https://globalgamejam.org/users/danshomrony\">Dan Shomrony</a>: Artist, Game Designer\n</p>\n<p><a class=\"text-secondary\" lang=\"\" title=\"View user profile.\" href=\"https://globalgamejam.org/users/dekel-carolla\">Dekel Carolla</a>: VFX Art, Animations</p>\n<p><a class=\"text-secondary\" lang=\"\" title=\"View user profile.\" href=\"https://globalgamejam.org/users/sagiv440\">Sagiv Reuben</a>: Programmer, Game Developer</p>\n<p><a class=\"text-secondary\" lang=\"\" title=\"View user profile.\" href=\"https://globalgamejam.org/users/alon-kaplan\">Alon Kaplan</a>: Music<br></p>\n<iframe frameborder=\"0\" src=\"https://itch.io/embed/3272708?bg_color=66fbd9&fg_color=222222&link_color=fa5c5c&border_color=bebebe\" width=\"552\" height=\"167\"><a href=\"https://sagiv440.itch.io/bubble-bi-bubble-boo\">Bubble Bi Bubble Boo by Sagi<span id=\"selection-marker-1\" class=\"redactor-selection-marker\"></span>v440</a></iframe>",
+      "New item": "<br><br>",
+      "videos": [
+        "https://www.youtube.com/watch?v=i6BW5FDoW-8"
+      ],
+      "images": [
+        "https://github.com/Sagiv440/GlobalGameJam2025/raw/master/Screenshots/GameScreenShot2.PNG?raw=true",
+        "https://github.com/Sagiv440/GlobalGameJam2025/raw/master/Screenshots/GameScreenShot1.PNG?raw=true"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/GlobalGameJam2025"
+        },
+        {
+          "name": "Global Game Jam",
+          "url": "https://globalgamejam.org/games/2025/bubble-bi-bubble-boo-9"
+        },
+        {
+          "name": "Itch.io",
+          "url": "https://sagiv440.itch.io/bubble-bi-bubble-boo"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Game Development",
+    "id": "grempa-and-me",
+    "name": "Grampa And Me (GlobalGameJam2024)",
+    "description": "The game is about a kid who was sent to spend the weekend with his Old Grumpy Grampa. You, as the player, need to cheer the kid up by planting various pranks around the house to prank the grandpa in order to make the kid laugh. Like every good prank, timing is the key to success. Click on the various objects around the house to make the grandpa interact with them and set your traps when he's not looking. Happy pranking :)",
+    "tags": [
+      {
+        "name": "C#",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Unity",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/grampaAndMeTitle.png?raw=true",
+    "details": {
+      "body": "The game is about a kid who was sent to spend the weekend with his Old Grumpy Grampa. You, as the player, need to cheer the kid up by planting various pranks around the house to prank the grandpa in order to make the kid laugh. Like every good prank, timing is the key to success. Click on the various objects around the house to make the grandpa interact with them and set your traps when he's not looking. Happy pranking :)",
+      "videos": [],
+      "images": [
+        "https://github.com/TechArtGeorgi/GGJ-2024-Haifa/raw/Master/GrampaAndMe.PNG?raw=true",
+        "https://github.com/TechArtGeorgi/GGJ-2024-Haifa/raw/Master/GrampaAndMeGame.PNG?raw=true",
+        "https://github.com/TechArtGeorgi/GGJ-2024-Haifa/raw/Master/GrampaAndMeCredits.PNG?raw=true"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/TechArtGeorgi/GGJ-2024-Haifa"
+        },
+        {
+          "name": "Global Game Jam",
+          "url": "https://globalgamejam.org/games/2024/grampa-and-me-4"
+        },
+        {
+          "name": "Download Game",
+          "url": "https://ggjv4.s3.us-west-1.amazonaws.com/files/games/2024/700906/exec/GrampaAndMe_1.zip?VersionId=1YU3JJd4Ynp7.ft.dDQwH66U7NDq93GV"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Game Development",
+    "id": "crusader-legacy",
+    "name": "Crusader Legacy (GlobalGameJam2023)",
+    "description": "It is a Tower Attack Game where your job as a commander is to get your soldiers through the Enemy fortifications.",
+    "tags": [
+      {
+        "name": "C#",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Unity",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://raw.githubusercontent.com/Sagiv440/GlobalGameJam2023/refs/heads/main/GGJ_Site_Upload/Screenshot%20from%202025-11-28%2021-29-06.png",
+    "details": {
+      "body": "<span class='font-bold text-2xl'>Global Game Jam 2023 Project:</span><br/><br/> A fast-paced prototype created during Global Game Jam 2023, focusing on rapid-prototyping, core gameplay programming, and tight-scope design; built under extreme time constraints, showcasing essential mechanics, player interaction, and teamwork-driven development while serving primarily as a learning experience in game design, iteration, and engine workflow.",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Sagiv440/GlobalGameJam2023/refs/heads/main/GGJ_Site_Upload/Screenshot1.png?raw=true",
+        "https://raw.githubusercontent.com/Sagiv440/GlobalGameJam2023/refs/heads/main/GGJ_Site_Upload/Screenshot2.png?raw=true",
+        "https://raw.githubusercontent.com/Sagiv440/GlobalGameJam2023/refs/heads/main/GGJ_Site_Upload/credits.png?raw=true"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/GlobalGameJam2023"
+        },
+        {
+          "name": "Download Game",
+          "url": "https://github.com/Sagiv440/GlobalGameJam2023/releases/download/GameJam_Submition/CrusaderLegacy.zip"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Game Development",
+    "id": "warm-the-king",
+    "name": "Warm The King (GameJam_Jerusalim_2022)",
+    "description": "A small strategy game where you manage resources to keep the fire lite and the king warm",
+    "tags": [
+      {
+        "name": "C#",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Unity",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://camo.githubusercontent.com/a41913f9e8544984c7308477d678072d443f2a510504bf249acaa1daea094cc0/68747470733a2f2f696d672e697463682e7a6f6e652f6157316e4c7a45784d546b784e6a457a4c6e42755a773d3d2f33313578323530253233632f37654e5541592e706e67",
+    "details": {
+      "body": "<p>In this Game you need to collet wood to keep the king's Fire feed&nbsp;</p><p>use the bird to chop wood and bring it in to fire&nbsp;</p><p>to select a bird click on it and the n click on the place you want it to work in&nbsp;<br></p><p>there are 4 jobs for the birds to do:&nbsp;</p><br/><p>● 1. Oltar: Assigning birds to the oltar will make the bird collect wood from the forest and bring it to the Other<br></p><p>● 2. Forest: Birds that are assigned to the Forest will begging to chop wood</p><p>● 3. Mine:&nbsp;Birds that are assigned to the Mine will begging to mine stone</p><p>● 4. Smelter:&nbsp;Birds that are assigned to the Smelter will begging to build Axes</p><br/><br/><p>Axe will enable the bird to chop 2 wood at one time</p><p>to make an axe you need at lest 1 wood and 2 stone in your inventory&nbsp;</p>\n\n<br/>\n<br/>\n<iframe frameborder=\"0\" src=\"https://itch.io/embed/1903943?dark=true\" width=\"552\" height=\"167\"><a href=\"https://sagiv440.itch.io/warm-the-king\">Warm The King by Sagiv440</a></iframe>",
+      "videos": [],
+      "images": [],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/GameJam_Jerusalim_2022"
+        },
+        {
+          "name": "itch.io",
+          "url": "https://sagiv440.itch.io/warm-the-king"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Game Development",
+    "id": "game-of-thrones",
+    "name": "Game Of Thrones (Hackaton2023)",
+    "description": "A political card Game where you decided the fate of your political career and the Rest of the nation. This game was inspired by recent events in Israel political events. But doesn't have a political message. It is only designed to entertain the Ides behind politics",
+    "tags": [
+      {
+        "name": "C#",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Unity",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://camo.githubusercontent.com/d54956a5d954657477ab1d7c98db0cd9912aa8ef75a6bba6a810d86076ed9683/68747470733a2f2f696d672e697463682e7a6f6e652f6157316e4c7a45784e6a59314e6a6b304c6e42755a773d3d2f33313578323530253233632f4e4b537a67512e706e67",
+    "details": {
+      "body": "A political card Game where you decided the fate of your political career and the Rest of the nation. This game was inspired by recent events in Israel political events. But doesn't have a political message. It is only designed to entertain the Ides behind politics",
+      "videos": [],
+      "images": [],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/Hackaton2023"
+        },
+        {
+          "name": "itch.io",
+          "url": "https://sagiv440.itch.io/game-of-throunse"
+        }
+      ]
+    }
+  },
+  {
+    "highlight": true,
+    "category": "Electronics",
+    "id": "linux-utility-scripts",
+    "name": "Linux Utility Scripts",
+    "description": "A collection of shell scripts for every day linux use. install, uninstal apps, select gpu type ext...",
+    "tags": [
+      {
+        "name": "Shell",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Linux",
+        "color": "blue-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/linux-utility-scripts/master/assets/Bash_%20Banner%20.png",
+    "details": {
+      "body": "<h3 class='font-bold text-2xl'>Description</h3>\n<p>\nThis repository is a collection of shell scripts I've created over time for everyday use on my Linux machines.\n</p>\n\n<br/><br/>\n\n<h3 class='font-bold text-2xl'>auto-install.sh</h3>\n<p>\nAuto-install is a script that takes binary application files and installs them on the machine.\n<br/>\nIt does this by copying the binary file into <code>/opt/[name-of-the-program]</code>\nand creating an alias for ease of use in the terminal.\n<br/><br/>\n\n<h3 class='font-bold'>Usage:</h3>\n<code>./install_app.sh [source_file_or_folder] [app_name] [-f] [-d]</code>\n<br/><br/>\n\n<h3 class='font-bold'>Examples:</h3>\n<code>./install_app.sh ~/Downloads/Etcher.AppImage etcher<br/>\n./install_app.sh ~/Downloads/balenaEtcher-linux-x64 balena-etcher -f -d</code>\n<br/><br/>\n\n<h3 class='font-bold'>Flags:</h3>\n<code>-f</code> &nbsp;Force reinstall (delete old files before installing)<br/>\n<code>-d</code> &nbsp;Copy the entire folder (including dependencies)<br/>\n</p>\n\n<br/><br/>\n\n<h3 class='font-bold text-2xl'>uninstall.sh</h3>\n<p>\nRemoves any program that was installed using <code>auto-install.sh</code>.\n<br/><br/>\n\n<h3 class='font-bold'>Usage:</h3>\n<code>./uninstall_app.sh [app_name] [-f]</code>\n<br/><br/>\n\n<h3 class='font-bold'>Examples:</h3>\n<code>./uninstall_app.sh balena-etcher<br/>\n./uninstall_app.sh etcher -f</code>\n<br/><br/>\n\n<h3 class='font-bold'>Removes:</h3>\n<code>- /opt/[app_name] (folder or single file)<br/>\n- /usr/local/bin/[app_name] (symlink)</code>\n<br/><br/>\n\n<h3 class='font-bold'>Flags:</h3>\n<code>-f</code> &nbsp;Skip confirmation.<br/>\n</p>\n\n<br/><br/>\n\n<h3 class='font-bold text-2xl'>run_nvidia.sh / run_intel.sh</h3>\n<p>\nForce programs to run using a specific GPU.\n<br/><br/>\n\n<h3 class='font-bold'>Usage:</h3>\nNvidia: <code>./run_nvidia.sh [app_name]</code><br/>\nIntel: <code>./run_intel.sh [app_name]</code><br/>\n</p>\n\n",
+      " (copy)": "",
+      "": "",
+      "videos": [],
+      "images": [],
+      "likes": [
+        {
+          "name": "Link to repository",
+          "url": "https://github.com/Sagiv440/linux-utility-scripts"
+        }
+      ]
+    }
+  },
+  {
+    "highlight": true,
+    "category": "Fullstack",
+    "id": "idan-studio-arad",
+    "name": "Idan Arad Website",
+    "description": "A business website design to market the Indians new business and to connect him to new custemers.",
+    "tags": [
+      {
+        "name": "Frontend",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Wix",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/Idans-Website.png",
+    "details": {
+      "body": "<h3 class=\"font-bold text-2xl\">Description</h3>\n<p>\n\n\nThis is my first full-scale project, developed as a favor for a friend. The website was created as a platform for Idan to promote his new business in architectural home design.\n\n\n\n\nIt features a clean and intuitive scrolling experience, with each component thoughtfully layered to create a cohesive flow. In addition, dedicated pages such as About, Blog, and Portfolio were included to keep the main page focused and uncluttered while still providing access to more detailed content.\n\n</p>\n\n<br/><br/>\n\n<h3 class=\"font-bold text-2xl\">Goals and Purpose</h3>\n\n<ul class='mt-5 list-disc ml-5 space-y-2'>\n<li>Establish a strong online presence for the architectural studio</li>\n<li>Showcase projects in a clean, visually focused environment</li>\n<li>Communicate the studio’s design philosophy and services</li>\n<li>Attract potential clients and generate inquiries</li>\n<li>Maintain a balance between aesthetics and usability</li>\n</ul>\n\n<br/><br/>\n\n<h3 class=\"font-bold text-2xl\">Key Features</h3>\n\n<ul class='mt-5 list-disc ml-5 space-y-2'>\n<li>Clean, modern UI with a minimalistic design approach</li>\n<li>Layered section layout for intuitive navigation</li>\n<li>Dedicated pages (About, Portfolio, Blog) for deeper exploration</li>\n<li>Strong visual emphasis on architectural projects and imagery</li>\n<li>Responsive design optimized for different screen sizes</li>\n<li>Clear content hierarchy to keep the main page uncluttered</li>\n</ul>\n\n<br/><br/>\n\n\n\n",
+      "videos": [],
+      "likes": [
+        {
+          "name": "Link to Website",
+          "url": "https://www.idanstudioarad1.com/"
+        }
+      ]
+    }
+  },
+  {
+    "highlight": true,
+    "category": "Fullstack",
+    "id": "protfolio-website-template",
+    "name": "Portfolio Website Template",
+    "description": "Template Website that can be easly changed and adopted to sute the need of the user",
+    "tags": [
+      {
+        "name": "Frontend",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "JavaScript",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Json",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "React",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/My-Website.png",
+    "details": {
+      "body": "<h3 class=\"font-bold text-2xl\">Description</h3>\n<p>\n  This project is a fully featured portfolio website template built in React.\n  It is designed to help anyone quickly create and publish their own personal\n  website with minimal setup. The template provides a clean structure, a modern\n  layout, and easy customization so users can focus on presenting their work\n  and identity.\n</p>\n\n<br/><br/>\n\n<h3 class=\"font-bold text-2xl\">Goals and Purpose</h3>\n<p>\n  - Provide an accessible starting point for people with little or no frontend experience.<br/>\n  - Offer a modern, responsive design that works across all devices.<br/>\n  - Allow users to customize their personal website by editing simple data files or React components.<br/>\n  - Demonstrate how to structure a professional personal website using React.\n</p>\n\n<br/><br/>\n\n<h3 class=\"font-bold text-2xl\">Features</h3>\n<p>\n  <strong>Modern and Responsive UI</strong><br/>\n  Clean and minimal design that works seamlessly on mobile, tablet, and desktop.\n  <br/><br/>\n\n  <strong>Built with React</strong><br/>\n  Component-based architecture with reusable, modular code that is easy to extend.\n  <br/><br/>\n\n  <strong>Dynamic Project Viewer</strong><br/>\n  Loads projects from JSON or local files, includes built-in filtering and search,\n  and supports detailed project pages with images, videos, and descriptions.\n  <br/><br/>\n\n  <strong>Smooth Animations</strong><br/>\n  Uses Framer Motion to create fluid section transitions and animated UI elements.\n  <br/><br/>\n\n  <strong>Easy Content Editing</strong><br/>\n  Sections such as About Me, Projects, and Skills can be edited without any backend setup.\n  <br/><br/>\n\n  <strong>Hash-Based Routing</strong><br/>\n  Fully compatible with static hosting platforms like GitHub Pages.\n  <br/><br/>\n\n  <strong>Lightweight and Fast</strong><br/>\n  Optimized build, efficient asset loading, and minimal dependencies.\n</p>\n\n<br/><br/>\n\n<h3 class=\"font-bold text-2xl\">How To</h3>\n<p>\n<strong>Add Projects/Timeline:</strong><br/>\nThe website loads a JSON file from the web that stores all website data.  \nThis allows you to change the content of the website without touching its code.<br/>\nThe JSON file URLs can be found in: <code>src/constants/index.js</code> under the variables  \n<code>PROJECTS_FILE_URL</code> and <code>TIMELINE_FILE_URL</code>.<br/>\nExample files <code>Projects.json</code> and <code>Experience.json</code> are also included.\n<br/><br/>\n\n<strong>Change Colors</strong><br/>\nTo change the website's color theme, go to the root folder and open the <code>tailwind.config</code> file.  \nThis file controls all colors used in the website — from backgrounds to text.\n<br/><br/>\n</p>\n\n<br/><br/>\n\n<h3 class=\"font-bold text-2xl\">My Role</h3>\n<p>\n  I developed the entire frontend from the ground up, including UI and layout design,\n  component structure, navigation and routing, mobile-first design, animation setup,\n  performance optimizations, and deployment configuration. This project strengthened\n  my understanding of reusable component patterns, UI design, and modern frontend workflows.\n</p>\n\n",
+      "videos": [],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/sagiv-reuben/tree/master"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Fullstack",
+    "id": "database-management",
+    "name": "Database Management Webpage",
+    "description": "Developed a simple yet effective web interface for managing data on a web server, built with React and utilizing Axios for HTTP communication.",
+    "tags": [
+      {
+        "name": "Frontend",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "JavaScript",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "React",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://github.com/Sagiv440/ReactMidProject/blob/master/media/ServerManagement.png?raw=true",
+    "details": {
+      "body": "<h1 class=\"font-bold text-2xl\">Discription</h1>\n<p>My react mid course project desigen to surrmerize what I've learn so far in frontend developemnt at Yanive Arad Traning Labs. I't is a simple database management system that load data form an external server and display it in a readable and user fandly formant. incorparating https api request to read and write and update the data base. a simple ui interface with css effect for better user experiance. </p>\n<br/><br/>\n<h1 class=\"font-bold text-2xl\">Libraries And Hooks Used</h1>\n<ul class='mt-5 list-disc ml-5 space-y-2'>\n<li><strong>axios</strong> - For getting and sending data to the server. For this project, <a href=\"https://jsonplaceholder.typicode.com/\" target=\"_blank\" rel=\"noopener\">jsonplaceholder</a> is used as the server.</li>\n<li><strong>useState</strong> - For saving the state of components.</li>\n<li><strong>useEffect</strong> - For running code during changes in the component lifecycle.</li>\n<li><strong>useMemo</strong> - For reducing render load on the browser.</li>\n</ul>\n<br/><br/>\n\n<h2>Application Components Structure</h2>\n<pre><code>App.jsx\n|\n|-->AddNewUser.jsx\n|\n|-->User.jsx\n| |\n| |-->OtherData.jsx\n|\n|--> Tasks.jsx\n| |-->TasksView.jsx\n| |-->TaskAdd.jsx\n|\n|--> Posts.jsx\n|-->PostsView.jsx\n</code></pre>",
+      "videos": [],
+      "images": [
+        "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/midProject.png?raw=true",
+        "https://github.com/Sagiv440/ReactMidProject/raw/master/media/UserMenu_Explaned.PNG?raw=true",
+        "https://github.com/Sagiv440/ReactMidProject/raw/master/media/Search%20User.PNG?raw=true"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/ReactMidProject"
+        },
+        {
+          "name": "Deployed Example",
+          "url": "https://sagiv440.github.io/ReactMidProject/"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Fullstack",
+    "id": "e-commerce",
+    "name": "E-Commerce",
+    "description": "A E-Commerce Store Template made in vite React. Thin project is deigned to show skils and knolage in react an front end development.",
+    "tags": [
+      {
+        "name": "Frontend",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "JavaScript",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "React",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://media.githubusercontent.com/media/Sagiv440/sagiv-reuben/master/src/assets/projects/eCommers.png?raw=true",
+    "details": {
+      "body": "A E-Commerce Store Template made in vite React. Thin project is deigned to show skils and knolage in react an front end development. linke to working example",
+      "videos": [],
+      "images": [
+        "https://github.com/Sagiv440/ReactFinalProject/raw/master/Images/OrderLog.PNG?raw=true",
+        "https://github.com/Sagiv440/ReactFinalProject/raw/master/Images/AdminProduct.PNG?raw=true"
+      ],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/ReactFinalProject"
+        },
+        {
+          "name": "Working Example",
+          "url": "https://sagiv440.github.io/ReactFinalProject/"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Fullstack",
+    "id": "factory-employee-management-system",
+    "name": "Factory Employee Management System",
+    "description": "Developed an HTTPS-based web server for managing employees in a factory, built using the Node.js framework with an Express server architecture. ",
+    "tags": [
+      {
+        "name": "Backend",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "JavaScript",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "Node.js",
+        "color": "green-text-gradient"
+      }
+    ],
+    "image": "https://github.com/Sagiv440/NodeJSProject/raw/master/FactoryManagment.png?raw=true",
+    "details": {
+      "body": "<h1 class=\"font-bold text-2xl\">Description</h1>\n<p>\nMy Node.js mid-project in Yaniv Arad's Fullstack course. This project is a simple backend system designed to manage the status and shifts of workers in a factory.  \nIt uses a local JSON file and an external MongoDB database to store catalog data and update the various states of an employee.  \nIt also handles login for both administrators and users using JSON Web Tokens and adjusts access accordingly.\n</p>\n\n<br/><br/>\n\n<h1 class=\"font-bold text-2xl\">Summary</h1>\n<ul class='mt-5 list-disc ml-5 space-y-2'>\n  <li><strong>HTTPS API</strong> – Full implementation of the HTTPS API for server-based communication.</li>\n  <li><strong>JSON</strong> – Support for saving local settings and admin info.</li>\n  <li><strong>MongoDB</strong> – Handles all database heavy lifting, including saving, sorting, and finding employees.</li>\n  <li><strong>JSON Web Tokens</strong> – End-to-end encryption for secure access to various server functions.</li>\n</ul>\n\n",
+      "videos": [],
+      "images": [],
+      "likes": [
+        {
+          "name": "Link to source code",
+          "url": "https://github.com/Sagiv440/NodeJSProject"
+        }
+      ]
+    }
+  }
+]
