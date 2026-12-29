@@ -101,6 +101,43 @@
     }
   },
   {
+    "highlight": true,
+    "category": "Game Development",
+    "id": "platform",
+    "name": "3D Platform",
+    "description": "My dream game. a 3d combat platformer heavily inspired by the PlayStation 2 games: Ratchet and Clank, and Jak and Daxter. ",
+    "tags": [
+      {
+        "name": "Godot",
+        "color": "blue-text-gradient"
+      },
+      {
+        "name": "C#",
+        "color": "green-text-gradient"
+      },
+      {
+        "name": "Blender",
+        "color": "pink-text-gradient"
+      }
+    ],
+    "image": "https://raw.githubusercontent.com/Sagiv440/sagiv-reuben/master/src/assets/projects/3dPlatform/cover.jpg",
+    "details": {
+      "body": "<h3 class=\"font-bold text-2xl\">Description</h3>\n<p>This project doesn't have a name yet. It started as a small dream of mine: to build a game inspired by my favorite series from the early 2000s, Ratchet and Clank.</p>\n<br>\n<p>It's currently a prototype. My hope is to capture the magic of those old games while giving them a new spin of my own.</p>",
+      "videos": [
+        "https://www.youtube.com/watch?v=YtIP1fhJqFI"
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/Sagiv440/sagiv-reuben/master/src/assets/projects/3dPlatform/island.jpg",
+        "https://raw.githubusercontent.com/Sagiv440/sagiv-reuben/master/src/assets/projects/3dPlatform/platforming.jpg",
+        "https://raw.githubusercontent.com/Sagiv440/sagiv-reuben/master/src/assets/projects/3dPlatform/combat.jpg",
+        "https://raw.githubusercontent.com/Sagiv440/sagiv-reuben/master/src/assets/projects/3dPlatform/hammer-slam.jpg",
+        "https://raw.githubusercontent.com/Sagiv440/sagiv-reuben/master/src/assets/projects/3dPlatform/village.jpg",
+        "https://raw.githubusercontent.com/Sagiv440/sagiv-reuben/master/src/assets/projects/3dPlatform/dialogue.jpg"
+      ],
+      "likes": []
+    }
+  },
+  {
     "category": "Game Development",
     "id": "roboshift",
     "name": "Roboshift",
