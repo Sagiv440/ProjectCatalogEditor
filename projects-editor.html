@@ -204,6 +204,16 @@
   .wysiwyg .text-4xl { font-size: 2.25em; }
   .wysiwyg .text-secondary { color: var(--link); }
   .wysiwyg img { max-width: 100%; height: auto; display: block; margin: 8px 0; border: 1px dashed #bbb; }
+  .wysiwyg { padding-right: max(16px, calc(100% - 596px)); }   /* same text width as the site, so images wrap the same way */
+  .wysiwyg img { cursor: pointer; }
+  /* image resize controls: these sit beside the editable area, so they are never saved into the HTML */
+  .wysiwyg-wrap { position: relative; overflow: hidden; }
+  .img-outline { position: absolute; border: 2px solid var(--gold-border); pointer-events: none; }
+  .img-handle { position: absolute; right: -8px; bottom: -8px; width: 16px; height: 16px; background: var(--gold-2); border: 2px solid var(--gold-border); border-radius: 3px; cursor: nwse-resize; pointer-events: auto; touch-action: none; }
+  .img-sizebar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 7px 9px; font-size: 12px; background: var(--panel-2); border: 1px solid var(--border-dark); border-bottom: 0; }
+  .img-outline[hidden], .img-sizebar[hidden] { display: none; }
+  .img-sizebar button { padding: 4px 9px; font-size: 12px; }
+  .img-sizebar input { width: 76px; padding: 4px 6px; font-size: 12px; background: var(--panel); color: var(--text); border: 1px solid var(--border-dark); border-radius: 4px; }
   .wysiwyg a { color: var(--link); }
   .wysiwyg code { background: #f0f2f2; padding: 1px 4px; border-radius: 3px; font-size: .9em; }
   .wysiwyg pre { background: #f0f2f2; padding: 10px; border-radius: 4px; overflow-x: auto; }
@@ -721,8 +731,98 @@ function bodyEditor(p) {
 
   const ce = el("div", { class: "wysiwyg", contenteditable: "true" });
   ce.innerHTML = p.details.body || "";
-  ce.addEventListener("input", () => p.details.body = ce.innerHTML);
+  ce.addEventListener("input", () => { p.details.body = ce.innerHTML; placeOutline(); });
   bodyEditorEl = ce;
+
+  /* ----- Image resize: click an image, then use the size bar or drag the corner ----- */
+  const DEFAULT_IMG_WIDTH = 360, MIN_IMG_WIDTH = 40, MAX_IMG_WIDTH = 1200;
+  let img = null;   // the selected image
+  const handle = el("div", { class: "img-handle", title: "Drag to resize" });
+  const outline = el("div", { class: "img-outline", hidden: "" }, handle);
+  const widthInp = el("input", { type: "number", min: MIN_IMG_WIDTH, step: 10, "aria-label": "Image width in pixels" });
+  const sizeBtn = (label, w) => el("button", { type: "button", title: w ? w + " px wide" : "Remove the size limit", onclick: (e) => { e.preventDefault(); setWidth(w); } }, label);
+  const sizeBar = el("div", { class: "img-sizebar", hidden: "" },
+    "Image width:", sizeBtn("Small", 220), sizeBtn("Medium", 360), sizeBtn("Large", 480), sizeBtn("Full", 0), widthInp, "px",
+    el("button", { type: "button", title: "Put this image next to the one before it. If they don't fit, it moves down a line.", onclick: (e) => { e.preventDefault(); putBeside(); } }, "Beside previous"),
+    el("button", { type: "button", title: "Put this image on a line of its own", onclick: (e) => { e.preventDefault(); ownLine(); } }, "Own line"));
+
+  function placeOutline() {
+    if (img && !ce.contains(img)) img = null;
+    outline.hidden = sizeBar.hidden = !img;
+    if (!img) return;
+    const a = img.getBoundingClientRect(), b = ceWrap.getBoundingClientRect();
+    Object.assign(outline.style, { left: a.left - b.left + "px", top: a.top - b.top + "px", width: a.width + "px", height: a.height + "px" });
+    if (document.activeElement !== widthInp) widthInp.value = Math.round(a.width);
+  }
+  function selectImg(i) { img = i; placeOutline(); }
+  // width 0 = no limit. max-width keeps the image inside the page on phones.
+  function setWidth(w) {
+    if (!img) return;
+    img.removeAttribute("width"); img.removeAttribute("height");
+    img.style.width = w ? Math.min(MAX_IMG_WIDTH, Math.max(MIN_IMG_WIDTH, Math.round(w))) + "px" : "";
+    img.style.maxWidth = inRow(img) ? ROW_MAX : w ? "100%" : "";
+    img.style.height = w ? "auto" : "";
+    if (!img.getAttribute("style")) img.removeAttribute("style");
+    p.details.body = ce.innerHTML;
+    placeOutline();
+  }
+  // Side by side: images in the same block become inline-block, so the browser wraps
+  // them onto the next line when the column is too narrow (including on phones).
+  const ROW_GAP = 12, ROW_MAX = `calc(100% - ${ROW_GAP}px)`;
+  const inRow = (i) => i.style.display === "inline-block";
+  const isEmpty = (n) => !n.textContent.trim() && !n.querySelector("img, iframe, video, hr");
+  function setRow(i, on) {
+    i.style.display = on ? "inline-block" : "";
+    i.style.verticalAlign = on ? "top" : "";
+    i.style.marginRight = on ? ROW_GAP + "px" : "";
+    i.style.maxWidth = on ? ROW_MAX : i.style.width ? "100%" : "";
+    if (!i.getAttribute("style")) i.removeAttribute("style");
+  }
+  function putBeside() {
+    if (!img) return;
+    const all = [...ce.querySelectorAll("img")], prev = all[all.indexOf(img) - 1];
+    if (!prev) { toast("There is no image before this one", true); return; }
+    const between = document.createRange();
+    between.setStartAfter(prev); between.setEndBefore(img);
+    if (between.toString().trim()) { toast("There is text between these two images", true); return; }
+    if (prev.parentElement !== img.parentElement) {
+      // keep the row in its own block, so nearby text doesn't flow around it
+      if (prev.parentElement === ce || prev.parentElement.textContent.trim()) {
+        const row = el("span", { style: "display: block;" });
+        prev.replaceWith(row); row.append(prev);
+      }
+      let old = img.parentElement;
+      prev.after(img);
+      while (old !== ce && isEmpty(old)) { const up = old.parentElement; old.remove(); old = up; }
+    }
+    while (prev.nextSibling !== img) prev.nextSibling.remove();   // only spaces and line breaks
+    setRow(prev, true); setRow(img, true);
+    p.details.body = ce.innerHTML;
+    placeOutline();
+    if (Math.abs(prev.getBoundingClientRect().top - img.getBoundingClientRect().top) > 2) toast("Too wide to fit side by side: make the images smaller");
+  }
+  function ownLine() {
+    if (!img) return;
+    setRow(img, false);
+    p.details.body = ce.innerHTML;
+    placeOutline();
+  }
+  widthInp.addEventListener("input", () => { if (+widthInp.value >= MIN_IMG_WIDTH) setWidth(+widthInp.value); });
+  widthInp.addEventListener("click", () => widthInp.select());
+  widthInp.addEventListener("blur", placeOutline);
+  ce.addEventListener("click", (e) => selectImg(e.target.tagName === "IMG" ? e.target : null));
+  ce.addEventListener("scroll", placeOutline);
+  ce.addEventListener("load", placeOutline, true);
+  new ResizeObserver(placeOutline).observe(ce);
+  handle.addEventListener("pointerdown", (e) => {
+    e.preventDefault();
+    handle.setPointerCapture(e.pointerId);
+    const startX = e.clientX, startW = img.getBoundingClientRect().width;
+    const maxW = img.parentElement.getBoundingClientRect().width - (inRow(img) ? ROW_GAP : 0);
+    const drag = (ev) => setWidth(Math.min(maxW, startW + ev.clientX - startX));
+    handle.addEventListener("pointermove", drag);
+    handle.addEventListener("lostpointercapture", () => handle.removeEventListener("pointermove", drag), { once: true });
+  });
 
   function tbBtn(label, title, fn) {
     return el("button", { title, onclick: (e) => { e.preventDefault(); fn(); } }, label);
@@ -769,16 +869,18 @@ function bodyEditor(p) {
   function insertImage() {
     const url = prompt("Image URL:");
     if (!url) return;
-    cmd("insertHTML", `<p><img src="${escapeHtml(url)}"></p>`);
+    cmd("insertHTML", `<p><img src="${escapeHtml(url)}" style="width: ${DEFAULT_IMG_WIDTH}px; max-width: 100%; height: auto;"></p>`);
   }
 
   const editorHost = el("div", {});
-  editorHost.appendChild(ce);
+  const ceWrap = el("div", { class: "wysiwyg-wrap" }, ce, outline);
+  editorHost.append(sizeBar, ceWrap);
 
   function toggleRaw(btn) {
     if (!rawMode) {
       // switch to raw
       flushBody();
+      selectImg(null);
       rawMode = true;
       btn.classList.add("toggled");
       const ta = el("textarea", { id: "rawBody", class: "raw-area" }, p.details.body || "");
@@ -794,14 +896,14 @@ function bodyEditor(p) {
       btn.classList.remove("toggled");
       ce.innerHTML = p.details.body || "";
       editorHost.innerHTML = "";
-      editorHost.appendChild(ce);
+      editorHost.append(sizeBar, ceWrap);
       bodyEditorEl = ce;
     }
   }
 
   wrap.appendChild(tb);
   wrap.appendChild(editorHost);
-  wrap.appendChild(el("div", { class: "hint" }, "Tip: \"Raw HTML\" lets you paste/tune the exact markup. Headings use your font-bold / text-2xl classes."));
+  wrap.appendChild(el("div", { class: "hint" }, "Tip: click an image to resize it or put it beside the previous one. The text column on the site is about 580 px wide. \"Raw HTML\" lets you paste/tune the exact markup. Headings use your font-bold / text-2xl classes."));
   return wrap;
 }
 
